@@ -11,12 +11,13 @@
 ![Vercel](https://img.shields.io/badge/Vercel-000000?logo=vercel)
 ## 🏆 Achievement
 
-**Second Place — Hackathon**
+![Second Rank](https://img.shields.io/badge/INNoVi-Second_Rank-silver?style=for-the-badge)
 
-MatiMantra secured second rank for its innovative approach to agricultural challenges through artificial intelligence, multilingual accessibility and digital farming assistance.
+**🥈 Second Rank — INNoVi Intra-Collegiate Hackathon**
 
-Developed collaboratively by Siddhesh Dhanawade and Purva Joshi.
+MatiMantra secured second rank at the INNoVi Intra-Collegiate Hackathon for its innovative AI-powered agricultural assistance platform.
 
+Developed collaboratively by Team Destiny — Siddhesh Dhanawade and Purva Joshi.
 ## 🌾 About the Project
 
 MatiMantra is a multilingual AI-powered agricultural assistance platform designed to help farmers make informed agricultural decisions.
