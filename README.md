@@ -9,6 +9,13 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 ![Gemini AI](https://img.shields.io/badge/Gemini-AI-4285F4)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?logo=vercel)
+## 🏆 Achievement
+
+**Second Place — Hackathon**
+
+MatiMantra secured second rank for its innovative approach to agricultural challenges through artificial intelligence, multilingual accessibility and digital farming assistance.
+
+Developed collaboratively by Siddhesh Dhanawade and Purva Joshi.
 
 ## 🌾 About the Project
 
